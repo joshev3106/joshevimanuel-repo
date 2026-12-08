@@ -42,8 +42,8 @@ Currently writing a paper on predicting posyandu (integrated health post) coordi
 
 ## 📊 GitHub Stats
 
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=username-anda&show_icons=true&theme=tokyonight)
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=username-anda&layout=compact&theme=tokyonight)
+![GitHub Stats](https://github-profile-summary-cards.vercel.app/api/cards/stats?username=username-anda&theme=github_dark)
+![Top Languages](https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=username-anda&theme=github_dark)
 
 <p align="center">
   <img src="https://streak-stats.demolab.com/?user=joshev3106&theme=radical" alt="GitHub Streak" />
